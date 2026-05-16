@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+
+# Environment
+.env
+
+# Repo cache (cloned repositories)
+repo_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Coverage / pytest
+.coverage
+htmlcov/
+.pytest_cache/
+*__pycache__
